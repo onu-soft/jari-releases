@@ -1,15 +1,15 @@
 {
-  "version": "0.1.94",
-  "notes": "자리 v0.1.94",
-  "pub_date": "2026-12-13T03:21:39Z",
+  "version": "0.1.96",
+  "notes": "자리 v0.1.96",
+  "pub_date": "2026-12-13T03:58:31Z",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRGNEVVBBY0V6YkJzZmFmQWREN050cDkrbklabTRBUjRoWTF0WlFodllGMy8vUXFURGpUUXJRK0ZFVVd4aUw2WGNNQUVSYWpQWG56WEJIZ2hlZVJ6TlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMxODEzCWZpbGU667aA66qoIOyekOumrF8wLjEuOTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45NApOcGo1Q2ZSVlFodEFSWksrS3JhRWVycnJXdXJCdG5hU3lnRnFMTSswQUVqb213OGRRbjE4dFZDMEJBSStpbUo3R2Q0L3NCVHVGbmw2OVFqNDF1YUlDdz09Cg==",
-      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.94/Jari-Parent-win-0.1.94.exe"
-    },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRGZHNHJ6N1l0RFpQSzMxY1BLMkFNRGdaZkx0RHB0ZXNGRVE3WDJsWlBPK1BHNnhkWkFqQVgzbmczUU5SZWNLOTFuR0pORC8rRHpReWtwM0EyVmQydUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMxNjI4CWZpbGU667aA66qoIOyekOumrC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjk0ClFQN1FUVlpQaitNM0JhZ1RLUlp1eDBtK0FRZG1JMHNGWmZwdmpEenZBQnFkL2UwNFQyVXF4ZGRpNFVDNmpJWE0rL05BU1FJaGFNS2NvSFBrekpzU0R3PT0K",
-      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.94/Jari-Parent-mac-0.1.94.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRFljTFR3d2RZVUZCbER6bVdRNDQwYllzeEhGL2RTUDVJaU9IbGxJYWVrRjFiK2dZaFV6WWZQSlB1RmVBWXpFNHZHcUdBZVQwUkZzL0xWWFJ5cE14SkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMzODcyCWZpbGU667aA66qoIOyekOumrC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjk2CkxtOGwyVFpsTnorTUpzZ1pEOGQxM3l0aERtaldING9hK21zc3I5SUViSkRFRGNpVkMrdEg3cTdPN0k2clYreXl5K1JZQUJodG4zaTFsdFZveGJNMUNnPT0K",
+      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.96/Jari-Parent-mac-0.1.96.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRGJZT05FUFd6aGVwWTVJbjg0cGZ3bS93NkpzRXNpUDQ4Zm1aMDM4eEhlVEdUUTlYNVV4STk0eTVSZTB4Y2Y5eHBWeDZxbktaWlpRV1JqVnBKTzN0R1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM0MDI3CWZpbGU667aA66qoIOyekOumrF8wLjEuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45NgpMTGJJR2ZBRkkwdWVLV1NaaTlLU0tKbjBxbWVFaC9VeWI4TnZiemJXTE1QZEVzQ0crTXV0dS9IVHBLdFQvNmxhZ3RSeUNIejVSOFlET0ZmQWhrcFZCZz09Cg==",
+      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.96/Jari-Parent-win-0.1.96.exe"
     }
   }
 }

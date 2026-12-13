@@ -1,14 +1,14 @@
 {
-  "version": "0.1.94",
-  "pub_date": "2026-12-13T03:21:39Z",
+  "version": "0.1.96",
+  "pub_date": "2026-12-13T03:58:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRGRHWis0Tjd6YTduUFpkMHRaVGQyR1VJSkxzaHpEWjhuUTg3RnRuR2w5NFZkYnFPY2ZLSnNRcThKamdOb3dhc2NRWkJLMG90NlZqc3FRTzNUclo5ZEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMxODExCWZpbGU6SmFyaS1DaGlsZC1tYWMtMC4xLjk0LnppcAp5QVhNd2JvRWk2Z1Q0cUZ3b2srSVJnRWlVL1dlMFF3aFhqaU9UcStIN3VTWDM2alo4ZnA5a0lhY2N4NHlXV05vM3FJbnc2U2VMVzB3L3U2aVNhdVJDdz09Cg==",
-      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.94/Jari-Child-mac-0.1.94.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRFZuUWRWV3JLUEp4QjlkanM3ZkZkbHZ5YXBCTUNPZWc5TW5CU0c2clJMNnBQR01POGhUWDR1a1hUMXhzYjYxTzZ5MzJ5UEthZ1hQQ2Y2anFpSm9JZXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM0MDQ0CWZpbGU6SmFyaS1DaGlsZC1tYWMtMC4xLjk2LnppcAo2MkdZbW9HcW1zRlZxbnFtSSs5TEF2S0M0OEsza2YwclducDhiMXgrd2NwU1IxTzFwbWtzZFI5TlBTTUVWRXpVZ2ZXK25EZSt6NEFJV04rdjJsTFBEQT09Cg==",
+      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.96/Jari-Child-mac-0.1.96.zip"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRGZ6bUZXQjhOVm5leHloRVMxNFVCMjcwUUhyaGFlckF2SmJzbmxZdWhqNFFNYnBHWEh0N25zUTU4cHlMdDFRYmxFV0R6MDB4Vjh1eEF2S3kwNURjMEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMyMDYyCWZpbGU6SmFyaS1DaGlsZFVwZGF0ZS13aW4tMC4xLjk0LnppcApoYkI3bHR2c0NpYzVyMjNSRlhTOFBVRlVKZjlSM2g5K3VKckRBb3U0UFkxZEtlYlMwQVV3RnQ3cFJUeGlnZUtwSkVZRzVxUWEzS1g2dzg0U0Z3OFNBdz09Cg==",
-      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.94/Jari-ChildUpdate-win-0.1.94.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaHRaWmJTU2UrRGEraXF1dDMyQWRjQi84YkdLV3V4NmZGamdkaWkzTGJKMm9IejNuajc1V2NnYjNHelRZTmNuNXZpL01NYmY5TDdlRDkxcWJlK1FLckp0VnVsNmRKQVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM0MjcwCWZpbGU6SmFyaS1DaGlsZFVwZGF0ZS13aW4tMC4xLjk2LnppcApTY2N6Slp5TzNwZkdnNEYwMm5xL3lvQjFQcWp6UjdBUVlxNy84OE14Y3NRM2FrWnovdzVWQ1hUMGFTK0FoUmU0UG9tNHlrdTZVMEo4c3VEQWxoMHpEQT09Cg==",
+      "url": "https://github.com/onu-soft/jari-releases/releases/download/v0.1.96/Jari-ChildUpdate-win-0.1.96.zip"
     }
   }
 }
